@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+{% if redirect_after_error %}
+<meta http-equiv="refresh" content="3; url={{ url_for(' login') }}" >
+{% endrif %}
+</head>
+<body>
+
+
+<h2>Login</h2>
+
+
+<!-- Formulário com método POST para enviar dados de forma segura ao servidor -->
+<form method="POST">
+<input type="text" name="username" placeholder="Usuário">
+<br><br>
+<input type="password" name="password" placeholder="Senha">
+<br><br>
+<button type="submit">Entrar</button>
+</form>
+
+
+</body>
+</html>
+

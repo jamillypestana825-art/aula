@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bem-vindo</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+
+<h1>Bem-vindo, {{ user }} 🚀</h1>
+
+
+<marquee><h1>Você está logado! Parabéns!</h1></marquee>
+<p>Esta é a página de boas-vindas. Você pode acessar esta página apenas se estiver logado. Aproveite sua experiência!</p>
+<audio controls>
+ <source src="{{ url_for('static', filname= musica.mp3') }}" type="audio/mpe">
+    Seu navegador não suporta a tag de áudio.
+</audio>
+
+
+<div class="welcome-message">
+   
+</div>
+
+
+<a href="/logout">Sair</a>
+
+
+</body>
+</html>
