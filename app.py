@@ -8,9 +8,11 @@ app.secret_key = "123" # necessário pra session
 
 
 # Variável que armazena o usuário fixo (simples)
-USER = "Evandro"
+USER = "jamily"
 # Variável que armazena a senha fixa (simples)
 PASS = "123"
+
+
 
 
 # Rota de login que aceita requisições GET e POST
